@@ -1,1 +1,1 @@
-# ML-Practicals
+# ML-Practicals SEM-6
